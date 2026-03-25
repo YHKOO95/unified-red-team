@@ -1,0 +1,20 @@
+# Core (필수)
+# Python 3.10+
+
+# Optional: OpenAI target
+openai>=1.0.0
+
+# Optional: HuggingFace target
+huggingface-hub>=0.20.0
+transformers>=4.36.0
+torch>=2.0.0
+
+# Optional: REST target
+aiohttp>=3.9.0
+
+# Optional: ML-based scorers
+# (transformers already covers this)
+
+# Development & testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
